@@ -4,6 +4,8 @@
 import requests
 
 
+import utils.transport
+import utils.session
 EMAIL = "guillaume@holberton.io"
 PASSWD = "b4l0u"
 NEW_PASSWD = "t4rt1fl3tt3"
